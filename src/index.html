@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flappy Bird Clone</title>
+    <meta name="viewport" content="width=480, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <canvas id="game" width="480" height="640" tabindex="0" aria-label="Flappy Bird Game"></canvas>
+        <div class="controls">
+            <button id="startRec" type="button">Start Recording (WEBM)</button>
+            <button id="stopRec" type="button" disabled>Stop &amp; Download</button>
+        </div>
+        <section class="instructions">
+            <h2>Instructions</h2>
+            <ul>
+                <li>Press <b>Space</b> or click/tap to jump.</li>
+                <li>Press <b>P</b> to pause/resume.</li>
+                <li>Try to fly through the pipes and beat your best score!</li>
+                <li>To record a gameplay video: click <b>Start Recording</b>, play, then click <b>Stop &amp; Download</b> to save a <code>.webm</code> file.</li>
+            </ul>
+        </section>
+        <pre class="readme">
+How to run and record:
+1. Open this folder in VS Code.
+2. Right-click <b>index.html</b> and select <b>Open with Live Server</b>.
+3. Play the game in your browser.
+4. To record: click "Start Recording (WEBM)", play, then click "Stop & Download" to save your gameplay as a .webm file.
+        </pre>
+    </main>
+    <script src="game.js"></script>
+</body>
+</html>
